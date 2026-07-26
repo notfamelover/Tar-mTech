@@ -1,0 +1,1 @@
+export { RegionInfoPanel } from "./RegionInfoPanel";

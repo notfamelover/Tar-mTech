@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "id": "c3cd8d78-f8bb-4a52-996f-a7d80f6c71bf",
+      "regionId": "c14caf54-26f2-419b-84dd-b9114f0ca446",
+      "regionName": "Domates Tarlası",
+      "status": "completed",
+      "createdAt": "2026-07-25T23:28:42.382Z",
+      "startedAt": "2026-07-25T23:28:42.382Z",
+      "completedAt": "2026-07-25T23:29:41.257Z",
+      "pathSnapshot": [],
+      "pathLengthMeters": 8829.355202419367,
+      "machineWidthMeters": 1,
+      "plannedSpeedMps": 1.5,
+      "fuelStartLiters": 40
+    },
+    {
+      "id": "d10855c9-bc58-4896-bb50-779600e05adb",
+      "regionId": "206fc4dc-1692-49f9-8239-0f87352b1378",
+      "regionName": "Çilek Tarlası",
+      "status": "completed",
+      "createdAt": "2026-07-25T23:27:19.613Z",
+      "startedAt": "2026-07-25T23:27:19.613Z",
+      "completedAt": "2026-07-25T23:28:14.404Z",
+      "pathSnapshot": [],
+      "pathLengthMeters": 8215.771448375792,
+      "machineWidthMeters": 1,
+      "plannedSpeedMps": 1.5,
+      "fuelStartLiters": 40
+    },
+    {
+      "id": "efe6695f-3ee7-40cd-a8f3-f48dfbee0bae",
+      "regionId": "c14caf54-26f2-419b-84dd-b9114f0ca446",
+      "regionName": "Domates Tarlası",
+      "status": "completed",
+      "createdAt": "2026-07-25T23:21:51.492Z",
+      "startedAt": "2026-07-25T23:21:51.492Z",
+      "completedAt": "2026-07-25T23:22:50.392Z",
+      "pathSnapshot": [],
+      "pathLengthMeters": 8829.355202419367,
+      "machineWidthMeters": 1,
+      "plannedSpeedMps": 1.5,
+      "fuelStartLiters": 40
+    },
+    {
+      "id": "bd77864d-0497-4681-b520-2e6cb7fd5ba2",
+      "regionId": "c14caf54-26f2-419b-84dd-b9114f0ca446",
+      "regionName": "Domates Tarlası",
+      "status": "cancelled",
+      "createdAt": "2026-07-25T23:14:34.985Z",
+      "startedAt": "2026-07-25T23:14:34.985Z",
+      "completedAt": "2026-07-25T23:16:52.770Z",
+      "pathSnapshot": [],
+      "pathLengthMeters": 8829.355202419367,
+      "machineWidthMeters": 1,
+      "plannedSpeedMps": 1.5,
+      "fuelStartLiters": 40
+    },
+    {
+      "id": "8bfb9a2f-5b2f-4758-9a6d-85cf99b37823",
+      "regionId": "c14caf54-26f2-419b-84dd-b9114f0ca446",
+      "regionName": "Domates Tarlası",
+      "status": "cancelled",
+      "createdAt": "2026-07-25T23:14:06.861Z",
+      "startedAt": "2026-07-25T23:14:06.861Z",
+      "completedAt": "2026-07-25T23:14:32.841Z",
+      "pathSnapshot": [],
+      "pathLengthMeters": 8829.355202419367,
+      "machineWidthMeters": 1,
+      "plannedSpeedMps": 1.5,
+      "fuelStartLiters": 40
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-brand-950: #1a312c;
+  --color-brand-700: #428475;
+  --color-brand-300: #89d7b7;
+  --color-brand-50: #fff4e1;
+}
